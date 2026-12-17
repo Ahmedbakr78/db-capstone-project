@@ -1,0 +1,11 @@
++---------------------+-------+
+| tbl                 | rows_ |
++---------------------+-------+
+| Customers           |  1000 |
+| Orders              |  1000 |
+| OrderItems          |  1000 |
+| OrderDeliveryStatus |  1000 |
+| MenuItems           |    33 |
+| Bookings            |     9 |
+| Staff               |     5 |
++---------------------+-------+

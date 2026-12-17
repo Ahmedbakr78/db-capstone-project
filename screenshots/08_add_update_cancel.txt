@@ -1,0 +1,5 @@
+--------------
+CALL AddBooking(9, 5, '2027-02-14', 4)
+--------------
+
+ERROR 1062 (23000) at line 2: Duplicate entry '9' for key 'PRIMARY'

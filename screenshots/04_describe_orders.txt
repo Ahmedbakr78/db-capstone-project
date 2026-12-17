@@ -1,0 +1,11 @@
++--------------+---------------+------+-----+---------+----------------+
+| Field        | Type          | Null | Key | Default | Extra          |
++--------------+---------------+------+-----+---------+----------------+
+| OrderID      | int(11)       | NO   | PRI | NULL    | auto_increment |
+| OrderRef     | varchar(20)   | NO   |     | NULL    |                |
+| CustomerID   | int(11)       | NO   | MUL | NULL    |                |
+| OrderDate    | date          | NO   | MUL | NULL    |                |
+| Quantity     | int(11)       | NO   |     | 1       |                |
+| TotalCost    | decimal(10,2) | NO   |     | NULL    |                |
+| DeliveryCost | decimal(10,2) | NO   |     | 0.00    |                |
++--------------+---------------+------+-----+---------+----------------+

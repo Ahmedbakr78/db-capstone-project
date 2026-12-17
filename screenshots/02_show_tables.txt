@@ -1,0 +1,11 @@
++-------------------------+
+| Tables_in_LittleLemonDB |
++-------------------------+
+| Bookings                |
+| Customers               |
+| MenuItems               |
+| OrderDeliveryStatus     |
+| OrderItems              |
+| Orders                  |
+| Staff                   |
++-------------------------+
